@@ -1,6 +1,6 @@
-# Reservasi Hotel - SMK Pameran
+# Reservasi Hotel Untuk Pameran SMK
 
-Project web Reservasi Hotel pakai Laravel.
+Project web Reservasi Hotel Laravel.
 
 ---
 
